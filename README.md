@@ -1,6 +1,6 @@
 # Customizable Discord Vanity Scanner Bot
 
-A lightweight, multi-server Discord bot that automatically grants and removes a customizable reward role when members add a specific keyword or link (like `discord.gg/yourserver`) to their custom status.
+A lightweight, multi-server Discord bot that automatically grants and removes a customizable reward role when members add a specific keyword or link (like `discord.gg/darkclan`) to their custom status.
 
 ## Features
 * **100% Automatic:** Uses Discord's presence gateway events to instantly detect when a user changes their status.
